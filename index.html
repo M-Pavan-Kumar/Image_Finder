@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Search for Images by entering name</h1>
+      <form action="" id="form">
+        <input
+          type="text"
+          id="srch-inp"
+          placeholder="Search for images"
+          required
+        />
+        <button type="submit">Search</button>
+      </form>
+    </header>
+    <p id="message-area"></p>
+    <main>
+      <div id="images-container"></div>
+      <div
+        style="
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-top: 30px;
+        "
+      >
+        <button id="load-more-btn" style="display: none">Load more</button>
+      </div>
+    </main>
+
+    <div id="lightbox" class="hidden">
+      <div id="lightbox-content">
+        <span id="lightbox-close">&times;</span>
+        <img id="lightbox-image" src="" alt="" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
